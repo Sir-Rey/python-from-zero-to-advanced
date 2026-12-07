@@ -55,4 +55,4 @@ Shortest: 150.0 cm
 
 **Extension.** Print a row of `#` characters for each plant as it is entered, one `#` per 10 cm.
 
-**Ready to move on?** You are if your survey passes all four tests. See the [solutions](../solutions/02-control-flow.md) once you have tried it, and check the [roadmap](../README.md#learning-roadmap) to see which stages are available.
+**Ready to move on?** Continue to [Stage 03](../03-data-structures/README.md) once your survey passes all four tests. See the [solutions](../solutions/02-control-flow.md) when you have tried it.

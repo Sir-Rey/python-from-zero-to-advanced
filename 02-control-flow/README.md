@@ -17,4 +17,4 @@ So far, your programs have run every line once, from top to bottom. **Control fl
 
 A complete program using this stage is in [`examples/growth_simulation.py`](examples/growth_simulation.py). Open it in VS Code and click ▷, or paste it into a Colab cell.
 
-When you finish, take the [Stage 02 assessment](assessment.md). Answers are in the [Stage 02 solutions](../solutions/02-control-flow.md).
+When you finish, take the [Stage 02 assessment](assessment.md), then go to [Stage 03](../03-data-structures/README.md). Answers are in the [Stage 02 solutions](../solutions/02-control-flow.md).

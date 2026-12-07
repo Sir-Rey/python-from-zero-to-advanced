@@ -18,11 +18,24 @@ A quick comparison for the stages available so far.
 | Type of a value | `class(x)` | `type(x)` |
 | Loop over 1 to 3 | `for (i in 1:3)` | `for i in range(1, 4):` |
 | Skip an item | `next` | `continue` |
+| Vector or list | `c(1, 2, 3)` | `[1, 2, 3]` |
+| Add to the end | `x <- c(x, 4)` | `x.append(4)` |
+| First three items | `head(x, 3)` | `x[:3]` |
+| Named values | `list(a = 1)` | `{"a": 1}` |
+| Look up by name | `x[["a"]]` | `x["a"]` |
+| Is it in there? | `3 %in% x` | `3 in x` |
+| Unique values | `unique(x)` | `set(x)` |
+| Sort, largest first | `sort(x, decreasing = TRUE)` | `sorted(x, reverse=True)` |
+| Apply to each item | `sapply(x, f)` | `[f(item) for item in x]` |
+| Define a function | `f <- function(x) x + 1` | `def f(x): return x + 1` |
+| Load a toolbox | `library(stats)` | `import statistics` |
 | Run a script | `Rscript file.R` | `python file.py` |
 
-## Four differences that catch R users
+## Six differences that catch R users
 
 1. **Python counts from 0.** The first item is `x[0]`.
 2. **The end is left out.** `x[0:3]` gives items 0, 1 and 2.
 3. **`x[-1]` is the last item**, not "everything except the first".
 4. **Indentation replaces braces.**
+5. **Lists don't do arithmetic item by item.** `[1, 2] * 2` is `[1, 2, 1, 2]`.
+6. **Functions need `return`.** Without it, you get `None`.

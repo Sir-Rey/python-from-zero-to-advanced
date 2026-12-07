@@ -1,4 +1,4 @@
-# Cheat sheet: Stages 00 to 02
+# Cheat sheet: Stages 00 to 04
 
 | Task | Colab or notebook | Script in VS Code |
 |---|---|---|
@@ -54,6 +54,55 @@ Go
 3
 ```
 
+## Collections and functions
+
+```python
+# Containers
+heights = [142, 165, 158]
+location = (5.65, -0.19)
+yields = {"A": 4.2, "B": 3.6}
+species = {"aphid", "moth"}
+
+heights.append(171)
+yields["C"] = 5.0
+print(heights[:2], yields.get("Z", 0), "moth" in species)
+print(sorted(heights, reverse=True), sum(heights), max(heights))
+print([height / 100 for height in heights if height > 160])
+
+for number, height in enumerate(heights[:2], start=1):
+    print(number, height)
+for variety, value in yields.items():
+    print(variety, value)
+
+
+# Functions
+def plot_area(length_m, width_m=3):
+    """Return the area in square metres."""
+    return length_m * width_m
+
+
+assert plot_area(5) == 15
+print(plot_area(5, width_m=2))
+print(max(yields.items(), key=lambda pair: pair[1]))
+```
+
+Output:
+
+```text
+[142, 165] 0 True
+[171, 165, 158, 142] 636 171
+[1.65, 1.71]
+1 142
+2 165
+A 4.2
+B 3.6
+C 5.0
+10
+('C', 5.0)
+```
+
+## Errors
+
 | Error | Usual cause |
 |---|---|
 | `SyntaxError` | Missing bracket, quotation mark or colon |
@@ -62,4 +111,6 @@ Go
 | `TypeError` | Mixing types, such as text + number |
 | `ValueError` | Converting unsuitable text, such as `int("3.5")` |
 | `IndexError` | Position doesn't exist |
+| `KeyError` | Key isn't in the dictionary |
+| `AssertionError` | An `assert` test failed |
 | `ZeroDivisionError` | Dividing by zero |

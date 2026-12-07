@@ -1,4 +1,4 @@
-"""Turn the lessons into notebooks for Colab and VS Code.
+"""Turn the lessons and projects into notebooks for Colab and VS Code.
 
 Usage: python tools/make_notebooks.py          (write the notebooks)
        python tools/make_notebooks.py --check  (fail if any are out of date)
@@ -76,7 +76,8 @@ def make_notebook(lesson, text):
             add("markdown", LINK.sub(full_link, part))
 
     text = text.replace(badge(lesson) + "\n\n", "")
-    exercises_start = text.index("## Exercises")
+    # Project pages have no exercises section, so all their code becomes cells.
+    exercises_start = text.find("## Exercises")
     position = 0
     for match in CODE.finditer(text):
         label = match[1].strip()
@@ -118,7 +119,9 @@ def main():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding="utf-8", newline="\n")
 
-    for lesson in sorted(ROOT.glob("[0-9][0-9]-*/lessons/*.md")):
+    lessons = list(ROOT.glob("[0-9][0-9]-*/lessons/*.md"))
+    projects = list(ROOT.glob("15-capstone-projects/*/*.md"))
+    for lesson in sorted(lessons + projects):
         text = lesson.read_text(encoding="utf-8")
         if not CODE.search(text):
             continue
