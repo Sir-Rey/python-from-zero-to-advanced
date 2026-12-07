@@ -1,5 +1,7 @@
 # Lesson 7: Booleans and comparisons
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/01-python-fundamentals/07-booleans-and-comparisons.ipynb)
+
 ## Learning objectives
 
 - Use the six comparison operators.

@@ -1,20 +1,18 @@
-# Lesson 3: Installing Python and creating an environment
+# Lesson 8 (optional): Python environments
 
 ## Learning objectives
 
 - Understand Python version numbers.
 - Explain what an environment is.
-- Create and activate an environment for this course.
+- Create an environment for this course and use it in VS Code.
 
 ## Introduction
 
-You need a Python interpreter on your computer. You also need a way to stop one project's packages from breaking another's. That is what environments are for.
+The early stages install nothing extra, so you can skip this lesson for now. Once you install packages, you need a way to stop one project's packages from breaking another's. That is what environments are for. Colab users don't need them, because each Colab session is already separate.
 
 ## The idea in plain English
 
 **Version numbers.** In `3.13.2`, the `3` is the major version, `13` the feature version and `2` the bug-fix release. This course is written for **3.13**. Any recent 3.13 release will do, and later bug-fix releases are better.
-
-> If you have exactly **3.13.4**, update it. Python.org itself recommends a later 3.13 release, because 3.13.4 introduced several bugs.
 
 **Environments.** An environment is a separate folder with its own Python and its own packages. Think of separate greenhouses: what you spray in one does not affect the others.
 
@@ -38,12 +36,12 @@ python --version
 2. Steps inside that environment. The start of your prompt changes from `(base)` to `(python-course)`.
 3. Asks Python for its version. You should see `Python 3.13.` followed by another number.
 
-Run `conda activate python-course` **each time** you open a new prompt.
+If you work in the prompt, run `conda activate python-course` **each time** you open it.
 
 ## Option B: Python from python.org
 
 1. Go to [python.org/downloads](https://www.python.org/downloads/) and install Python 3.13.
-2. Open **Command Prompt** and go to your course folder ([Lesson 4](04-the-terminal.md) shows how).
+2. Open **Command Prompt** and go to your course folder ([Lesson 7](07-the-terminal.md) shows how).
 3. On Windows, run:
 
 ```console
@@ -61,6 +59,10 @@ python --version
 ```
 
 `venv` is Python's built-in environment tool. The first line creates an environment in a folder called `.venv`, and the second activates it.
+
+## Use it in VS Code
+
+Press `Ctrl+Shift+P`, type **Python: Select Interpreter** and choose `python-course` (or `.venv`). The ▷ button now uses that environment, with no need to activate it yourself.
 
 ## Common mistakes
 
@@ -94,11 +96,11 @@ Researchers record the environment used for each paper, so that others can rerun
 
 ## Summary
 
-Use one environment per project. Activate it before you work, and check with `python --version`.
+Use one environment per project, and select it in VS Code.
 
 ## Further reading
 
 - [conda: Managing environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 - [Python: venv](https://docs.python.org/3/library/venv.html)
 
-[← Previous](02-tools-untangled.md) | [Stage overview](../README.md) | [Next: The terminal →](04-the-terminal.md)
+[← Previous](07-the-terminal.md) | [Stage overview](../README.md)

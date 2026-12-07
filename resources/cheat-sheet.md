@@ -1,11 +1,10 @@
 # Cheat sheet: Stages 00 to 02
 
-```console
-conda activate python-course
-python my_script.py
-```
-
-Press `Ctrl+C` to stop a running program.
+| Task | Colab or notebook | Script in VS Code |
+|---|---|---|
+| Run | `Shift+Enter` | ▷ at the top right |
+| Stop | ■ beside the cell | `Ctrl+C` in the terminal panel |
+| Save | File > Save a copy in Drive (Colab) | `Ctrl+S` |
 
 ```python
 # Values

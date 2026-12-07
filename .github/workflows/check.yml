@@ -22,3 +22,5 @@ jobs:
           python-version: "3.13"
       - name: Run code examples and check internal links
         run: python tools/check_lessons.py
+      - name: Check that the notebooks are up to date
+        run: python tools/make_notebooks.py --check

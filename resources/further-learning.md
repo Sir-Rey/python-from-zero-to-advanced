@@ -6,7 +6,7 @@
 - [The Python Standard Library](https://docs.python.org/3/library/): a reference to look things up in
 - [PEP 8](https://peps.python.org/pep-0008/): the style guide
 
-You can also ask Python itself. In interactive mode, type `help(print)`.
+You can also ask Python itself. Run `help(print)` in a notebook cell.
 
 ## Free books
 

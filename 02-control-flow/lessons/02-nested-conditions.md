@@ -1,5 +1,7 @@
 # Lesson 2: Nested conditions
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/02-control-flow/02-nested-conditions.ipynb)
+
 ## Learning objectives
 
 - Place one `if` inside another.

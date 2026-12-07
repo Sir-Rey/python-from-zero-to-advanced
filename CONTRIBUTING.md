@@ -10,7 +10,7 @@ Open an issue and say which lesson it is, what you expected and what happened.
 
 1. Fork the repository and create a branch, such as `fix-loop-example`.
 2. Make your change.
-3. Run the checks: `python tools/check_lessons.py`
+3. Update the notebooks with `python tools/make_notebooks.py`, then run the checks with `python tools/check_lessons.py`.
 4. Open a pull request explaining the change.
 
 ## Lesson structure
@@ -27,6 +27,7 @@ Each lesson has: learning objectives, introduction, the idea in plain English, w
 
 ## Code rules
 
+- Everything must run in both Google Colab and VS Code.
 - Target Python 3.13 and follow PEP 8.
 - Use clear names with units, such as `height_cm`.
 - Name folders and lessons with hyphens, and Python files with underscores.

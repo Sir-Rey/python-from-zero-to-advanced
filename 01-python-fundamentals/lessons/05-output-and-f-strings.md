@@ -1,5 +1,7 @@
 # Lesson 5: Output and f-strings
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/01-python-fundamentals/05-output-and-f-strings.ipynb)
+
 ## Learning objectives
 
 - Put values inside text with f-strings.

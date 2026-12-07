@@ -4,7 +4,7 @@
 
 1. In an `if`/`elif`/`else` chain, what happens after the first match?
 2. Which numbers does `range(3, 9, 2)` give?
-3. How do you stop an infinite loop in the terminal?
+3. How do you stop an infinite loop in Colab, and for a script in VS Code?
 4. What is the difference between `break` and `continue`?
 5. Why should `total = 0` come before the loop?
 

@@ -1,4 +1,6 @@
-# Lesson 7: Reading your first error messages
+# Lesson 5: Reading your first error messages
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/00-getting-started/05-first-errors.ipynb)
 
 ## Learning objectives
 
@@ -20,6 +22,8 @@ Python's error report is called a **traceback**. Read it **from the bottom up**:
 ## Why it matters
 
 People who read the last line often fix a problem in seconds. People who skip it change things at random.
+
+The examples below show a script called `count.py`. In Colab and other notebooks the layout, and sometimes the wording, is a little different. You read it the same way.
 
 ## Example 1: a name Python doesn't know
 
@@ -80,7 +84,7 @@ IndentationError: unexpected indent
 1. Read the last line.
 2. Go to the line number. If it looks fine, check the line **above** it.
 3. Change **one** thing.
-4. Save, then run again.
+4. Run it again (in VS Code, save first).
 5. Still stuck? Search for the last line, leaving out your own file names.
 
 ## Common mistakes
@@ -122,4 +126,4 @@ Read from the bottom up: what went wrong, then where. Change one thing at a time
 
 - [The Python Tutorial: Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html) (the first two sections are enough for now)
 
-[← Previous](06-editors-and-notebooks.md) | [Stage overview](../README.md) | [Next: Git and GitHub →](08-git-and-github.md)
+[← Previous](04-running-python.md) | [Stage overview](../README.md) | [Next: Git and GitHub →](06-git-and-github.md)

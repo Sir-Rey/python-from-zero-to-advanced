@@ -51,7 +51,7 @@ GitHub shows the first line as a large heading and the word "replanted" in bold.
 
 ## Common mistakes
 
-- **Installing Python several times** and losing track of which one is running. Lesson 3 avoids this.
+- **Installing Python several times** and losing track of which one is running. Lesson 3 shows how to choose one in VS Code.
 - **Saving important files only inside a Colab session.** Colab's temporary storage is wiped. Save to Google Drive or download the file.
 - **Opening `.py` files in Word.** Word adds hidden formatting. Use a code editor.
 
@@ -76,11 +76,11 @@ A common research pattern is to explore the data in a notebook, then move the st
 
 ## Summary
 
-Python runs the code. Anaconda delivers Python and packages. VS Code and Jupyter are places to write code, and Colab is Jupyter-style notebooks on Google's computers.
+Python runs the code. Anaconda delivers Python and packages. VS Code and Jupyter are places to write code, and Colab is Jupyter-style notebooks on Google's computers. **In this course you will use Colab or VS Code.**
 
 ## Further reading
 
 - [Project Jupyter documentation](https://docs.jupyter.org/)
 - [GitHub: Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-[← Previous](01-what-is-programming.md) | [Stage overview](../README.md) | [Next: Installing Python →](03-installing-python.md)
+[← Previous](01-what-is-programming.md) | [Stage overview](../README.md) | [Next: Setting up Colab and VS Code →](03-setup-colab-and-vs-code.md)

@@ -6,12 +6,12 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 
 - [ ] 1. What programming and Python are
 - [ ] 2. The tools, untangled
-- [ ] 3. Installing Python
-- [ ] 4. The terminal
-- [ ] 5. Running Python
-- [ ] 6. Editors and notebooks
-- [ ] 7. First error messages
-- [ ] 8. Git and GitHub
+- [ ] 3. Setting up Colab and VS Code
+- [ ] 4. Running your first programs
+- [ ] 5. First error messages
+- [ ] 6. Git and GitHub
+- [ ] 7. The terminal (optional)
+- [ ] 8. Environments (optional)
 - [ ] **Assessment: setup report**
 
 ## Stage 01: Python fundamentals

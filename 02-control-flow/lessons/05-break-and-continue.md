@@ -1,5 +1,7 @@
 # Lesson 5: break and continue
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/02-control-flow/05-break-and-continue.ipynb)
+
 ## Learning objectives
 
 - Leave a loop early with `break`.
