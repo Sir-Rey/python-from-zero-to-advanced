@@ -1,4 +1,4 @@
-"""Simulate a seedling's growth. Run: python growth_simulation.py"""
+"""Simulate a seedling's growth. In VS Code, click the run button (top right)."""
 
 height_cm = 5.0
 target_cm = 20.0

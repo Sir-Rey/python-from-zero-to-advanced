@@ -1,5 +1,7 @@
 # Lesson 3: for loops and range()
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/02-control-flow/03-for-loops.ipynb)
+
 ## Learning objectives
 
 - Repeat code for each item in a group.

@@ -1,5 +1,7 @@
 # Lesson 4: while loops
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/02-control-flow/04-while-loops.ipynb)
+
 ## Learning objectives
 
 - Repeat code while a condition is true.
@@ -90,7 +92,7 @@ while day < 5:
     print(day)
 ```
 
-**Press `Ctrl+C` in the terminal to stop it.** Then add `day += 1` inside the loop.
+**To stop it:** in Colab or a notebook, click the stop button (■) beside the cell. For a script in VS Code, click in the terminal panel and press `Ctrl+C`. Then add `day += 1` inside the loop.
 
 Another trap is waiting for an exact decimal, such as `while x != 1.0`. Decimals are approximate, so the loop may step over the value. Use `<`.
 
@@ -145,7 +147,7 @@ print(n)
 
 ## Summary
 
-`while` repeats as long as its condition is true. Something inside the loop must eventually make it false. `Ctrl+C` stops a runaway loop.
+`while` repeats as long as its condition is true. Something inside the loop must eventually make it false. Know how to stop a runaway loop: ■ in a notebook, `Ctrl+C` for a script.
 
 ## Further reading
 

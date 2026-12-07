@@ -1,4 +1,4 @@
-# Lesson 4: The terminal
+# Lesson 7 (optional): The terminal
 
 ## Learning objectives
 
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-A **terminal** is a window where you control the computer by typing instead of clicking. Anaconda Prompt, Command Prompt and PowerShell are all terminals. You need only a handful of commands.
+A **terminal** is a window where you control the computer by typing instead of clicking. Anaconda Prompt, Command Prompt and PowerShell are all terminals. VS Code has one built in: choose **Terminal > New Terminal**. This course doesn't require it, but a handful of commands can be very useful.
 
 ## The idea in plain English
 
@@ -15,7 +15,7 @@ A terminal is always "standing" in one folder, called the **current directory** 
 
 ## Why it matters
 
-The most common beginner error is "can't open file". Usually the file exists and the terminal is standing somewhere else.
+When people run scripts by typing commands, the most common error is "can't open file". Usually the file exists and the terminal is standing somewhere else.
 
 ## Syntax
 
@@ -46,6 +46,8 @@ C:\Users\Ama\Documents\python-course>
 - **Spaces in names.** `cd My Data` can fail. Write `cd "My Data"`, or name folders with hyphens: `my-data`.
 - **Changing drives on Windows.** To move to drive D, use `cd /d D:\data`.
 - **Typing the prompt itself.** Type only what comes after `>`.
+
+To run a script, go to its folder and type `python first_script.py`.
 
 **Two time-savers:** press `Tab` to complete a name, and the up arrow to bring back your last command.
 
@@ -78,4 +80,4 @@ The terminal is always in one folder. Check where you are, list what's there, an
 
 - [Microsoft: cd command](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cd)
 
-[← Previous](03-installing-python.md) | [Stage overview](../README.md) | [Next: Running Python →](05-running-python.md)
+[← Previous](06-git-and-github.md) | [Stage overview](../README.md) | [Next: Environments →](08-environments.md)

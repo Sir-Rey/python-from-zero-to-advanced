@@ -2,9 +2,9 @@
 
 Here you learn the building blocks of every Python program: storing values, calculating, working with text, asking questions and comparing things.
 
-**Before you start:** you can write, save and run a script ([Stage 00](../00-getting-started/README.md)).
+**Before you start:** you can run code in Colab or VS Code ([Stage 00](../00-getting-started/README.md)).
 
-**Time:** about 8 to 10 hours. Type the examples yourself instead of pasting them. It feels slower, but you'll remember more.
+**Time:** about 8 to 10 hours. Click **Open in Colab** at the top of a lesson, or open the same lesson from the [`notebooks`](../notebooks/README.md) folder in VS Code. Change the examples and run them again: that is how you learn what each part does.
 
 | # | Lesson | You will be able to |
 |---|---|---|
@@ -17,6 +17,6 @@ Here you learn the building blocks of every Python program: storing values, calc
 | 7 | [Booleans and comparisons](lessons/07-booleans-and-comparisons.md) | Ask true-or-false questions |
 | 8 | [Logical operators](lessons/08-logical-operators.md) | Combine several conditions |
 
-A complete program using most of this stage is in [`examples/plot_report.py`](examples/plot_report.py).
+A complete program using most of this stage is in [`examples/plot_report.py`](examples/plot_report.py). Open it in VS Code and click ▷, or paste it into a Colab cell.
 
 When you finish, take the [Stage 01 assessment](assessment.md), then go to [Stage 02](../02-control-flow/README.md). Answers are in the [Stage 01 solutions](../solutions/01-python-fundamentals.md).

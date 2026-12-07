@@ -1,6 +1,7 @@
 # Python: From Zero to Advanced
 
 [![Check lessons](https://github.com/Sir-Rey/python-from-zero-to-advanced/actions/workflows/check.yml/badge.svg)](https://github.com/Sir-Rey/python-from-zero-to-advanced/actions/workflows/check.yml)
+![Runs in Colab and VS Code](https://img.shields.io/badge/runs%20in-Colab%20%7C%20VS%20Code-orange)
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -61,31 +62,22 @@ Follow the stages in order. Each one relies on those before it.
 
 ## Set up
 
-[Stage 00](00-getting-started/lessons/03-installing-python.md) explains every step. In short, with Anaconda:
+Everything runs in **Google Colab** or **VS Code**. Pick one:
 
-```console
-conda create --name python-course python=3.13
-conda activate python-course
-```
+| | Google Colab (quickest) | VS Code |
+|---|---|---|
+| 1 | Open a lesson | Install [VS Code](https://code.visualstudio.com/) and [Python](https://www.python.org/downloads/) (Anaconda's Python works too) |
+| 2 | Click **Open in Colab** | Add Microsoft's **Python** and **Jupyter** extensions |
+| 3 | **File > Save a copy in Drive** | Click **Code > Download ZIP** above, extract it and open the folder |
+| 4 | Press `Shift+Enter` to run a cell | Open a file in [`notebooks`](notebooks/README.md), or a `.py` file, and run it |
 
-Then get the files. Either click **Code > Download ZIP** above, or use Git:
+Try it now: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/00-getting-started/04-running-python.ipynb)
 
-```console
-git clone https://github.com/Sir-Rey/python-from-zero-to-advanced.git
-cd python-from-zero-to-advanced
-```
-
-Run an example:
-
-```console
-python 01-python-fundamentals/examples/plot_report.py
-```
-
-The stages available now need no extra packages.
+[Stage 00, Lesson 3](00-getting-started/lessons/03-setup-colab-and-vs-code.md) explains every step. The stages available now need no extra packages.
 
 ## How to use the course
 
-1. **Read a lesson** and type the examples yourself.
+1. **Open a lesson** in Colab or VS Code. Run each example, then change it and run it again.
 2. **Do the exercises** at the end of the lesson:
 
    | Level | What it asks |
@@ -113,10 +105,11 @@ Three to five sessions of 45 minutes a week works for many people. If you can't 
 ├── lessons/                 explanations and exercises (.md)
 ├── examples/                programs to run (.py), from Stage 01
 └── assessment.md            review questions and mini-project
+notebooks/                 The lessons as notebooks, for Colab and VS Code
 solutions/                 Explained answers, one file per stage
 progress/                  Progress tracker
 resources/                 R guide, glossary, cheat sheet, links
-tools/                     Script that tests the lessons
+tools/                     Scripts that test the lessons and make the notebooks
 ```
 
 ## Resources

@@ -1,5 +1,7 @@
 # Lesson 3: Numbers and arithmetic
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/01-python-fundamentals/03-numbers.ipynb)
+
 ## Learning objectives
 
 - Use Python's arithmetic operators.

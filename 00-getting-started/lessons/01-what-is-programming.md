@@ -1,5 +1,7 @@
 # Lesson 1: What programming and Python are
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/00-getting-started/01-what-is-programming.ipynb)
+
 ## Learning objectives
 
 - Explain what a program is.
@@ -26,7 +28,7 @@ Suppose you measured the height of 2,000 plants. Averaging them by hand is slow,
 
 ## A first look
 
-You don't need to run this yet. Just read it.
+Just read this for now. Lesson 3 shows you how to run code.
 
 ```python
 print("Hello, field!")

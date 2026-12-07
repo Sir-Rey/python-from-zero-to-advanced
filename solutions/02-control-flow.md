@@ -387,7 +387,7 @@ This needs one loop, not two, because we compare matching positions only.
 
 1. Its block runs, and the rest of the chain is skipped.
 2. 3, 5, 7.
-3. Press `Ctrl+C`.
+3. In Colab, click ■ beside the cell. In VS Code, press `Ctrl+C` in the terminal panel.
 4. `break` ends the loop. `continue` skips to the next pass.
 5. Inside the loop, it would be reset to 0 on every pass.
 

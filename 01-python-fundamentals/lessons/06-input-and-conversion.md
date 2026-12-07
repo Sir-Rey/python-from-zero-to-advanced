@@ -1,5 +1,7 @@
 # Lesson 6: Input and type conversion
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/01-python-fundamentals/06-input-and-conversion.ipynb)
+
 ## Learning objectives
 
 - Ask the user for a value.
@@ -47,7 +49,7 @@ Output:
 
 **Line by line:** `"12"` is text, so `* 2` repeats it. `int(typed)` makes a real number, so `* 2` doubles it.
 
-Now with real input. Here the user typed `5` and then `2.5`:
+Now with real input. In Colab, a box appears under the cell. In a VS Code notebook, it appears at the top of the window. For a VS Code script, type in the terminal panel. Here the user typed `5` and then `2.5`:
 
 <!-- stdin: 5|2.5 -->
 ```python

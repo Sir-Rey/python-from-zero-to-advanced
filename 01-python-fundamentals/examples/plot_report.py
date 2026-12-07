@@ -1,4 +1,4 @@
-"""Report the yield of one field plot. Run: python plot_report.py"""
+"""Report the yield of one field plot. In VS Code, click the run button (top right)."""
 
 variety = "Sorghum A"
 plot_length_m = 5.0

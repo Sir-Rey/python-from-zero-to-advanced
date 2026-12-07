@@ -1,5 +1,7 @@
 # Lesson 6: Nested loops and loop patterns
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/02-control-flow/06-nested-loops-and-patterns.ipynb)
+
 ## Learning objectives
 
 - Use a loop inside a loop.

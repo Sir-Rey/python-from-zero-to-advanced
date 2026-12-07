@@ -1,5 +1,7 @@
 # Lesson 1: Syntax, indentation and comments
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/01-python-fundamentals/01-syntax-and-comments.ipynb)
+
 ## Learning objectives
 
 - Explain what syntax means.

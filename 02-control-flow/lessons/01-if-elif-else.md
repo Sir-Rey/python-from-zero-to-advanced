@@ -1,5 +1,7 @@
 # Lesson 1: if, elif and else
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/02-control-flow/01-if-elif-else.ipynb)
+
 ## Learning objectives
 
 - Run code only when a condition is true.

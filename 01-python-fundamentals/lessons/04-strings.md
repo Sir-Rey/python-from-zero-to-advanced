@@ -1,5 +1,7 @@
 # Lesson 4: Strings
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/01-python-fundamentals/04-strings.ipynb)
+
 ## Learning objectives
 
 - Create and join strings.
