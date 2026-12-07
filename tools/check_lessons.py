@@ -1,0 +1,133 @@
+"""Run the code blocks in every Markdown file and check internal links.
+
+Usage: python tools/check_lessons.py
+The block labels are described in CONTRIBUTING.md.
+"""
+
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+BLOCK = re.compile(
+    r"(?:<!-- stdin: (?P<stdin>.*?) -->\n)?"
+    r"^```python(?P<label>[^\n]*)\n(?P<code>.*?)^```\n"
+    r"(?:\nOutput[^\n]*:\n\n```text\n(?P<output>.*?)^```)?",
+    re.DOTALL | re.MULTILINE,
+)
+LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
+FENCE = re.compile(r"^```.*?^```", re.DOTALL | re.MULTILINE)
+
+# Show typed input on screen, as a real terminal would.
+ECHO_INPUT = """\
+import builtins, sys
+_real_input = builtins.input
+def _input(prompt=""):
+    value = _real_input(prompt)
+    print(value)
+    return value
+builtins.input = _input
+exec(compile(open(sys.argv[1], encoding="utf-8").read(), "lesson.py", "exec"))
+"""
+
+
+def run(code, stdin):
+    with tempfile.TemporaryDirectory() as folder:
+        script = Path(folder) / "lesson.py"
+        script.write_text(code, encoding="utf-8")
+        return subprocess.run(
+            [sys.executable, "-X", "utf8", "-c", ECHO_INPUT, str(script)],
+            input="\n".join(stdin.split("|")) + "\n" if stdin else "",
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            timeout=30,
+            cwd=folder,
+            check=False,
+        )
+
+
+def tidy(text):
+    """Ignore spaces at the ends of lines, which editors often remove."""
+    return [line.rstrip() for line in text.rstrip().splitlines()]
+
+
+def check_block(match):
+    """Return a description of the problem, or None if the block is fine."""
+    label = match["label"].strip()
+    if label == "exercise":
+        return None
+    if label not in ("", "error"):
+        return f"unknown label {label!r}"
+    try:
+        result = run(match["code"], match["stdin"])
+    except subprocess.TimeoutExpired:
+        return "did not finish within 30 seconds"
+    expected = match["output"]
+
+    if label == "error":
+        if result.returncode == 0:
+            return "expected an error, but the code ran"
+        if expected is None:
+            return "an error block needs an Output block"
+        actual_line = result.stderr.strip().splitlines()[-1]
+        expected_line = expected.strip().splitlines()[-1]
+        if actual_line != expected_line:
+            return f"expected {expected_line!r}, got {actual_line!r}"
+        return None
+
+    if result.returncode != 0:
+        return result.stderr.strip()
+    if expected is not None and tidy(result.stdout) != tidy(expected):
+        return f"expected:\n{expected}\ngot:\n{result.stdout}"
+    return None
+
+
+def heading_anchors(path):
+    text = FENCE.sub("", path.read_text(encoding="utf-8"))
+    headings = re.findall(r"^#+ (.+)$", text, re.MULTILINE)
+    return {re.sub(r"[^\w\- ]", "", h.lower()).replace(" ", "-") for h in headings}
+
+
+def check_links(path, text):
+    for target in LINK.findall(re.sub(r"`[^`\n]*`", "", FENCE.sub("", text))):
+        if target.startswith(("http://", "https://", "mailto:")):
+            continue
+        file_part, _, anchor = target.partition("#")
+        linked = (path.parent / file_part).resolve() if file_part else path
+        if not linked.exists():
+            yield f"broken link: {target}"
+        elif anchor and anchor not in heading_anchors(linked):
+            yield f"missing heading: {target}"
+
+
+def main():
+    problems = []
+    blocks = 0
+    files = [p for p in sorted(ROOT.rglob("*.md")) if ".venv" not in p.parts]
+    for path in files:
+        text = path.read_text(encoding="utf-8")
+        name = path.relative_to(ROOT).as_posix()
+        for match in BLOCK.finditer(text):
+            blocks += match["label"].strip() != "exercise"
+            problem = check_block(match)
+            if problem:
+                line = text.count("\n", 0, match.start("code"))
+                problems.append(f"{name}:{line}: {problem}")
+        problems.extend(f"{name}: {p}" for p in check_links(path, text))
+
+    for path in sorted(ROOT.glob("[0-9][0-9]-*/examples/*.py")):
+        result = run(path.read_text(encoding="utf-8"), None)
+        if result.returncode != 0:
+            problems.append(f"{path.relative_to(ROOT)}: {result.stderr.strip()}")
+
+    print("\n\n".join(problems))
+    print(f"{len(files)} files, {blocks} code blocks run, {len(problems)} problems")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
