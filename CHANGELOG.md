@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (2026-12-07)
+
+- Stage 03: Data structures (8 lessons).
+- Stage 04: Functions and modules (8 lessons).
+- Five beginner projects, with notebooks and solutions.
+
 ## 0.2.0 (2026-12-07)
 
 - Google Colab and VS Code are now the main ways to run the course.

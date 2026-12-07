@@ -9,7 +9,7 @@ A free, step-by-step Python course that starts with "what is a program?" and is 
 
 **New here? [Start with Stage 00 →](00-getting-started/README.md)**
 
-> **Status:** Stages 00 to 02 are complete. The rest are planned and will be added in order.
+> **Status:** Stages 00 to 04 and the beginner projects are complete. The rest are planned and will be added in order.
 
 ## Contents
 
@@ -46,8 +46,8 @@ Follow the stages in order. Each one relies on those before it.
 | 00 | [Getting started](00-getting-started/README.md) | ✅ Available |
 | 01 | [Python fundamentals](01-python-fundamentals/README.md) | ✅ Available |
 | 02 | [Control flow](02-control-flow/README.md) | ✅ Available |
-| 03 | Data structures | Planned |
-| 04 | Functions and modules, then beginner projects | Planned |
+| 03 | [Data structures](03-data-structures/README.md) | ✅ Available |
+| 04 | [Functions and modules](04-functions/README.md), then the [beginner projects](15-capstone-projects/README.md) | ✅ Available |
 | 05 | Files and data | Planned |
 | 06 | Error handling and debugging | Planned |
 | 07 | Object-oriented programming, then intermediate projects | Planned |
@@ -58,7 +58,7 @@ Follow the stages in order. Each one relies on those before it.
 | 12 | Data analysis | Planned |
 | 13 | APIs, databases and automation | Planned |
 | 14 | Machine learning and computer vision | Planned |
-| 15 | Capstone projects | Planned |
+| 15 | [Projects](15-capstone-projects/README.md) | Beginner available, others planned |
 
 ## Set up
 
@@ -88,7 +88,8 @@ Try it now: [![Open in Colab](https://colab.research.google.com/assets/colab-bad
 
 3. **Check the [solutions](solutions/)** after a real attempt. Answers are folded away so you don't see them by accident.
 4. **Finish each stage** with its assessment and mini-project.
-5. **Track your progress.** Fork the repository and tick off lessons in the [progress tracker](progress/progress-tracker.md).
+5. **Build the [projects](15-capstone-projects/README.md)** as they open up.
+6. **Track your progress.** Fork the repository and tick off lessons in the [progress tracker](progress/progress-tracker.md).
 
 <details>
 <summary><b>How fast should I go?</b></summary>
@@ -105,8 +106,9 @@ Three to five sessions of 45 minutes a week works for many people. If you can't 
 ├── lessons/                 explanations and exercises (.md)
 ├── examples/                programs to run (.py), from Stage 01
 └── assessment.md            review questions and mini-project
-notebooks/                 The lessons as notebooks, for Colab and VS Code
-solutions/                 Explained answers, one file per stage
+15-capstone-projects/      Project briefs, by level
+notebooks/                 The lessons and projects as notebooks, for Colab and VS Code
+solutions/                 Explained answers, by stage
 progress/                  Progress tracker
 resources/                 R guide, glossary, cheat sheet, links
 tools/                     Scripts that test the lessons and make the notebooks

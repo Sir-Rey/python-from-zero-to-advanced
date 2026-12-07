@@ -36,6 +36,38 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 - [ ] 6. Nested loops and loop patterns
 - [ ] **Assessment: field survey**
 
+## Stage 03: Data structures
+
+- [ ] 1. Lists
+- [ ] 2. Slicing and looping through lists
+- [ ] 3. Tuples and unpacking
+- [ ] 4. Dictionaries
+- [ ] 5. Sets
+- [ ] 6. Nested data structures
+- [ ] 7. Comprehensions
+- [ ] 8. Sorting, filtering and choosing
+- [ ] **Assessment: trial analyser**
+
+## Stage 04: Functions and modules
+
+- [ ] 1. What functions are
+- [ ] 2. Parameters and return
+- [ ] 3. Default and keyword arguments
+- [ ] 4. \*args and \*\*kwargs
+- [ ] 5. Scope
+- [ ] 6. Built-in functions and lambda
+- [ ] 7. Recursion
+- [ ] 8. Modules and reusable code
+- [ ] **Assessment: DNA toolkit**
+
+## Beginner projects
+
+- [ ] 1. Simple calculator
+- [ ] 2. Temperature converter
+- [ ] 3. Number guessing game
+- [ ] 4. Student grade calculator
+- [ ] 5. Data summary program
+
 ## My notes
 
 | Date | What I learned | What to review |
