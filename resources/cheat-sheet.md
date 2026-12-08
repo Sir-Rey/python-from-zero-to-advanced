@@ -1,4 +1,4 @@
-# Cheat sheet: Stages 00 to 07
+# Cheat sheet: Stages 00 to 10
 
 | Task | Colab or notebook | Script in VS Code |
 |---|---|---|
@@ -157,6 +157,72 @@ Plot 1
 Problem: could not convert string to float: 'tall'
 Plot(name='A1', area_m2=15) 0.0015
 ```
+
+## Advanced tools
+
+```python
+import copy
+import re
+from collections import Counter, defaultdict, deque
+from datetime import date, timedelta
+from functools import wraps
+from itertools import combinations
+
+print(copy.deepcopy([[1], [2]]))
+first, *rest = [1, 2, 3]
+print(first, rest)
+print(re.findall(r"\d+", "plots 3 and 12"))
+print(date(2026, 6, 14) + timedelta(days=21))
+print(Counter("GATTACA").most_common(1), list(combinations("ABC", 2)))
+
+groups = defaultdict(list)
+groups["A"].append(4.2)
+queue = deque([1, 2])
+print(dict(groups), queue.popleft())
+
+
+def countdown(n):
+    while n:
+        yield n
+        n -= 1
+
+
+def show_name(function):
+    @wraps(function)
+    def wrapper(*args, **kwargs):
+        print("calling", function.__name__)
+        return function(*args, **kwargs)
+
+    return wrapper
+
+
+@show_name
+def total(values: list[float]) -> float:
+    return sum(values)
+
+
+print(total(list(countdown(3))))
+```
+
+Output:
+
+```text
+[[1], [2]]
+1 [2, 3]
+['3', '12']
+2026-07-05
+[('A', 3)] [('A', 'B'), ('A', 'C'), ('B', 'C')]
+{'A': [4.2]} 1
+calling total
+6
+```
+
+| Job | Command |
+|---|---|
+| Install a package | `python -m pip install pandas` |
+| Run tests | `python -m pytest` |
+| Tidy and check code | `ruff format .` and `ruff check .` |
+| New branch | `git switch --create my-branch` |
 
 ## Errors
 

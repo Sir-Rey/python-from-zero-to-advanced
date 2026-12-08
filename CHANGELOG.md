@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 (2026-12-08)
+
+- Stage 08: Advanced Python (10 lessons).
+- Stage 09: Algorithms and data structures (9 lessons).
+- Stage 10: Development tools and professional practices (9 lessons).
+
 ## 0.4.0 (2026-12-08)
 
 - Stage 05: Working with files and data (6 lessons).

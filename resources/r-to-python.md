@@ -35,9 +35,18 @@ A quick comparison for the stages available so far.
 | Handle an error | `tryCatch(..., error = ...)` | `try:` and `except ValueError:` |
 | Stop with an error | `stop("message")` | `raise ValueError("message")` |
 | Missing value | `NA` | `None` |
+| Real copy | `b <- a` | `b = copy.deepcopy(a)` |
+| All pairs | `combn(x, 2)` | `itertools.combinations(x, 2)` |
+| Running total | `cumsum(x)` | `itertools.accumulate(x)` |
+| Find a pattern | `str_extract_all(x, "\\d+")` | `re.findall(r"\d+", x)` |
+| Replace a pattern | `gsub(a, b, x)` | `re.sub(a, b, x)` |
+| Read a date | `as.Date("2026-06-14")` | `date.fromisoformat("2026-06-14")` |
+| Count values | `table(x)` | `collections.Counter(x)` |
+| Install a package | `install.packages("x")` | `python -m pip install x` |
+| Test | `expect_equal(a, b)` | `assert a == b` (pytest) |
 | Run a script | `Rscript file.R` | `python file.py` |
 
-## Six differences that catch R users
+## Seven differences that catch R users
 
 1. **Python counts from 0.** The first item is `x[0]`.
 2. **The end is left out.** `x[0:3]` gives items 0, 1 and 2.
@@ -45,3 +54,4 @@ A quick comparison for the stages available so far.
 4. **Indentation replaces braces.**
 5. **Lists don't do arithmetic item by item.** `[1, 2] * 2` is `[1, 2, 1, 2]`.
 6. **Functions need `return`.** Without it, you get `None`.
+7. **`b = a` doesn't copy a list or dictionary.** Both names refer to the same object.

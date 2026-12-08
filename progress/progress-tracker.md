@@ -107,6 +107,46 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 - [ ] 9. File organiser
 - [ ] 10. Agricultural dataset explorer
 
+## Stage 08: Advanced Python
+
+- [ ] 1. Mutability, copying and memory
+- [ ] 2. Unpacking and advanced comprehensions
+- [ ] 3. Iterators
+- [ ] 4. Generators
+- [ ] 5. Closures and functional tools
+- [ ] 6. Decorators
+- [ ] 7. Context managers and advanced exceptions
+- [ ] 8. Type hints and enumerations
+- [ ] 9. Regular expressions
+- [ ] 10. Dates and times
+- [ ] **Assessment: photo log**
+
+## Stage 09: Algorithms and data structures
+
+- [ ] 1. Algorithmic thinking and Big O
+- [ ] 2. Searching
+- [ ] 3. Simple sorting
+- [ ] 4. Fast sorting
+- [ ] 5. Stacks and queues
+- [ ] 6. Linked lists
+- [ ] 7. Hash tables
+- [ ] 8. Trees
+- [ ] 9. Problem-solving patterns
+- [ ] **Assessment: sequence search tool**
+
+## Stage 10: Development tools
+
+- [ ] 1. Packages and pip
+- [ ] 2. Environments and requirements
+- [ ] 3. Project structure and packages
+- [ ] 4. Clean code: PEP 8 and Ruff
+- [ ] 5. Testing with pytest
+- [ ] 6. Better tests
+- [ ] 7. Logging and configuration
+- [ ] 8. Git workflows
+- [ ] 9. Documentation and automation
+- [ ] **Assessment: professional package**
+
 ## My notes
 
 | Date | What I learned | What to review |
