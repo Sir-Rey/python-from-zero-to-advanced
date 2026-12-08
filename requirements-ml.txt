@@ -1,0 +1,4 @@
+# PyTorch, for Stage 14 and Project 17 (a large download)
+# Install with: python -m pip install -r requirements-ml.txt
+torch>=2.5
+torchvision>=0.20

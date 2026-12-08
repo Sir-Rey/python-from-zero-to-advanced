@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0 (2026-12-08)
+
+- Stage 13: APIs, databases and automation (8 lessons).
+- Stage 14: Machine learning and computer vision (12 lessons).
+- Six advanced projects.
+- A guide to publishing and maintaining a repository.
+- The course is complete.
+
 ## 0.6.0 (2026-12-08)
 
 - Stage 11: Scientific and data libraries (13 lessons).

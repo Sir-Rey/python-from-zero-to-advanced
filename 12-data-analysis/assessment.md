@@ -73,4 +73,4 @@ print("All tests passed")
 
 **Think about it.** Seeds in one tray share the same conditions. What does that mean for the chi-squared test?
 
-**Ready to move on?** Do [Project 11](../15-capstone-projects/intermediate/11-visualisation-report.md), then check the [roadmap](../README.md#learning-roadmap) for the next stage. See the [solutions](../solutions/12-data-analysis.md) when you have tried it.
+**Ready to move on?** Do [Project 11](../15-capstone-projects/intermediate/11-visualisation-report.md), then continue to [Stage 13](../13-apis-databases-and-automation/README.md). See the [solutions](../solutions/12-data-analysis.md) when you have tried it.

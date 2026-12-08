@@ -5,11 +5,11 @@
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A free, step-by-step Python course that starts with "what is a program?" and is growing towards data analysis, machine learning and computer vision. Many examples come from agriculture and biology.
+A free, step-by-step Python course that starts with "what is a program?" and ends with data analysis, machine learning and a U-Net that you build yourself. Many examples come from agriculture and biology.
 
 **New here? [Start with Stage 00 →](00-getting-started/README.md)**
 
-> **Status:** Stages 00 to 12, with the beginner and intermediate projects, are complete. The rest are planned and will be added in order.
+> **Complete:** 127 lessons in 15 stages, and 17 projects. Corrections and suggestions are welcome.
 
 ## Contents
 
@@ -56,9 +56,9 @@ Follow the stages in order. Each one relies on those before it.
 | 10 | [Development tools and testing](10-development-tools/README.md) | ✅ Available |
 | 11 | [Scientific and data libraries](11-python-libraries/README.md) | ✅ Available |
 | 12 | [Data analysis](12-data-analysis/README.md) | ✅ Available |
-| 13 | APIs, databases and automation | Planned |
-| 14 | Machine learning and computer vision | Planned |
-| 15 | [Projects](15-capstone-projects/README.md) | Beginner and intermediate available |
+| 13 | [APIs, databases and automation](13-apis-databases-and-automation/README.md) | ✅ Available |
+| 14 | [Machine learning and computer vision](14-machine-learning-and-computer-vision/README.md), then the [advanced projects](15-capstone-projects/README.md) | ✅ Available |
+| 15 | [Projects](15-capstone-projects/README.md) | ✅ Available |
 
 ## Set up
 
@@ -73,7 +73,7 @@ Everything runs in **Google Colab** or **VS Code**. Pick one:
 
 Try it now: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/00-getting-started/04-running-python.ipynb)
 
-[Stage 00, Lesson 3](00-getting-started/lessons/03-setup-colab-and-vs-code.md) explains every step. Stages 00 to 09 need no extra packages. Stage 10 shows you how to install them, and [`requirements.txt`](requirements.txt) lists those for Stages 11 and 12. Colab already has nearly all of them.
+[Stage 00, Lesson 3](00-getting-started/lessons/03-setup-colab-and-vs-code.md) explains every step. Stages 00 to 09 need no extra packages. Stage 10 shows you how to install them, and [`requirements.txt`](requirements.txt) lists those for Stages 11 to 14. Stage 14 also uses PyTorch ([`requirements-ml.txt`](requirements-ml.txt)). Colab already has nearly all of them.
 
 ## How to use the course
 
@@ -121,6 +121,7 @@ tools/                     Scripts that test the lessons and make the notebooks
 - [Glossary](resources/glossary.md)
 - [Cheat sheet](resources/cheat-sheet.md)
 - [Further learning](resources/further-learning.md)
+- [Publishing and maintaining a repository](resources/maintaining-the-course.md)
 
 ## Contributing and license
 

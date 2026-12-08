@@ -178,6 +178,43 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 - [ ] 9. Reproducible workflows
 - [ ] **Assessment: from messy file to report**
 
+## Stage 13: APIs, databases and automation
+
+- [ ] 1. How the web works
+- [ ] 2. Working with APIs
+- [ ] 3. SQL fundamentals
+- [ ] 4. Python and databases
+- [ ] 5. Web scraping
+- [ ] 6. Automating files and folders
+- [ ] 7. Automating reports
+- [ ] 8. Scheduling scripts
+- [ ] **Assessment: rain database**
+
+## Stage 14: Machine learning and computer vision
+
+- [ ] 1. What machine learning is
+- [ ] 2. Preparing data
+- [ ] 3. Evaluating models
+- [ ] 4. Improving models
+- [ ] 5. From images to features
+- [ ] 6. Neural networks from scratch
+- [ ] 7. PyTorch: tensors and gradients
+- [ ] 8. Datasets and the training loop
+- [ ] 9. Image classification with CNNs
+- [ ] 10. Augmentation and transfer learning
+- [ ] 11. Object detection
+- [ ] 12. Segmentation and U-Net
+- [ ] **Assessment: an honest experiment**
+
+## Advanced projects
+
+- [ ] 12. Scientific data analysis pipeline
+- [ ] 13. Image processing application
+- [ ] 14. Biological sequence analysis
+- [ ] 15. Exploring a farm survey
+- [ ] 16. A bird damage risk model
+- [ ] 17. Measuring panicle damage with U-Net
+
 ## My notes
 
 | Date | What I learned | What to review |
