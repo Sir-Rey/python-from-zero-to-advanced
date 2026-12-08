@@ -448,3 +448,66 @@ C        net              6.5        4.55
 Remember that the data is simulated, so these are answers about the exercise and not about real sorghum.
 
 </details>
+
+## Project 11: Visualisation report
+
+<details><summary>Show solution</summary>
+
+```python
+import matplotlib.pyplot as plt
+import pandas as pd
+
+STYLES = {"none": ("#D55E00", "o", "no net"), "net": ("#0072B2", "^", "net")}
+
+
+def prepare(path):
+    """Load the trial and drop plots without a yield."""
+    return pd.read_csv(path).dropna(subset=["yield_t_ha"])
+
+
+def gains(data):
+    """Return the extra yield from nets for each variety, largest first."""
+    means = data.pivot_table(index="variety", columns="protection", values="yield_t_ha")
+    return (means["net"] - means["none"]).sort_values(ascending=False)
+
+
+def draw_report(data):
+    """Return a figure with all plots and the gain from nets."""
+    fig, (left, right) = plt.subplots(1, 2, figsize=(9, 4))
+    varieties = sorted(data["variety"].unique())
+    for shift, (protection, (colour, marker, label)) in zip([-0.1, 0.1], STYLES.items()):
+        group = data[data["protection"] == protection]
+        positions = [varieties.index(variety) + shift for variety in group["variety"]]
+        left.scatter(positions, group["yield_t_ha"], color=colour, marker=marker, label=label)
+    left.set_xticks(range(len(varieties)), varieties)
+    left.set(xlabel="Variety", ylabel="Yield (t/ha)", ylim=(0, None))
+    left.legend()
+
+    extra = gains(data)
+    bars = right.bar(extra.index, extra, color="#0072B2")
+    right.bar_label(bars, fmt="+%.1f")
+    right.set(xlabel="Variety", ylabel="Extra yield with nets (t/ha)", ylim=(0, extra.max() * 1.2))
+    fig.suptitle("Nets raise yield in every variety, most of all in C")
+    fig.tight_layout()
+    return fig
+
+
+data = prepare("sorghum_trial.csv")
+figure = draw_report(data)
+figure.savefig("report.png", dpi=300)
+print(gains(data).round(2).to_dict())
+```
+
+Output:
+
+```text
+{'C': 1.92, 'A': 1.23, 'B': 0.65}
+```
+
+**Why it's built this way.** The left panel shows the evidence: every plot, with nothing hidden. The right panel gives the answer. The title says what to conclude, so nobody has to work it out. Blue and orange are safe for most colour-blind readers, and the markers still differ in black and white.
+
+**Text for farmers.** "Nets kept the birds away and raised the harvest in all three varieties. Variety C gained most: almost two tonnes more per hectare. Variety B loses least without nets, so it is the better choice if you can't afford them."
+
+With real data, add how large the trial was and in which season it took place.
+
+</details>

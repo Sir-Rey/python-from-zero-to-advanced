@@ -44,4 +44,4 @@ my project/
 
 **Extension.** Make a release, and add a changelog.
 
-**Ready to move on?** You now work the way professional developers do. Check the [roadmap](../README.md#learning-roadmap) for the next stage. See the [solutions](../solutions/10-development-tools.md) for answers to the questions.
+**Ready to move on?** You now work the way professional developers do. Continue to [Stage 11](../11-python-libraries/README.md). See the [solutions](../solutions/10-development-tools.md) for answers to the questions.

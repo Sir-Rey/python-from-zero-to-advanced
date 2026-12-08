@@ -106,6 +106,7 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 - [ ] 8. Student record system
 - [ ] 9. File organiser
 - [ ] 10. Agricultural dataset explorer
+- [ ] 11. Data visualisation report (after Stage 12)
 
 ## Stage 08: Advanced Python
 
@@ -146,6 +147,36 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 - [ ] 8. Git workflows
 - [ ] 9. Documentation and automation
 - [ ] **Assessment: professional package**
+
+## Stage 11: Libraries
+
+- [ ] 1. How to learn a library
+- [ ] 2. NumPy
+- [ ] 3. pandas
+- [ ] 4. Matplotlib
+- [ ] 5. Seaborn
+- [ ] 6. SciPy
+- [ ] 7. Statsmodels
+- [ ] 8. SymPy
+- [ ] 9. scikit-learn
+- [ ] 10. Pillow
+- [ ] 11. OpenCV
+- [ ] 12. Requests
+- [ ] 13. Biopython
+- [ ] **Assessment: leaf health report**
+
+## Stage 12: Data analysis
+
+- [ ] 1. Importing and inspecting
+- [ ] 2. Cleaning data
+- [ ] 3. Missing values
+- [ ] 4. Transforming and combining
+- [ ] 5. Filtering and grouping
+- [ ] 6. Descriptive statistics and correlation
+- [ ] 7. Exploratory data analysis
+- [ ] 8. Analysing experiments
+- [ ] 9. Reproducible workflows
+- [ ] **Assessment: from messy file to report**
 
 ## My notes
 

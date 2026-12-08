@@ -16,7 +16,13 @@ A small field trial with 3 varieties, 2 kinds of bird protection and 4 blocks (2
 | `bird_damage_pct` | Percentage of grain lost to birds |
 | `yield_t_ha` | Grain yield in tonnes per hectare |
 
-**To use it in Colab or VS Code**, run this once. It saves the file next to your notebook:
+## field_messy.csv
+
+Ten rows with typical mistakes: extra spaces, mixed capitals, units in cells, codes for missing values, a duplicate and an impossible height. Use it to practise cleaning.
+
+## Download
+
+**To use the trial in Colab or VS Code**, run this once. It saves the file next to your notebook:
 
 ```python download
 from urllib.request import urlretrieve

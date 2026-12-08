@@ -5,7 +5,7 @@ Lessons teach you the pieces. Projects teach you to put them together. Don't wai
 | Group | Start after | Status |
 |---|---|---|
 | Beginner | [Stage 04](../04-functions/README.md) | ✅ Available |
-| Intermediate | [Stage 07](../07-object-oriented-programming/README.md) | ✅ Available (a plotting project follows after Stage 11) |
+| Intermediate | [Stage 07](../07-object-oriented-programming/README.md) (Project 11 after Stage 12) | ✅ Available |
 | Advanced | Stage 12 or 14 | Planned |
 
 ## Beginner projects
@@ -29,6 +29,7 @@ Do them in order. Each is a little harder than the one before.
 | 8 | [Student record system](intermediate/08-student-records.md) | Classes, JSON, menus | 4 hours |
 | 9 | [File organiser](intermediate/09-file-organiser.md) | Paths, safety, automation | 3 hours |
 | 10 | [Agricultural dataset explorer](intermediate/10-dataset-explorer.md) | Classes, data analysis | 4 hours |
+| 11 | [Data visualisation report](intermediate/11-visualisation-report.md) | pandas, charts, communication | 3 to 4 hours |
 
 ## How to work
 
