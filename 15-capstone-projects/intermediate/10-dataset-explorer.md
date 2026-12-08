@@ -105,6 +105,6 @@ Write a sentence or two for each:
 - Calculate the correlation between bird damage and yield, using your function from Project 6.
 - Load a dataset from your own work. Which parts of your class can you use unchanged?
 
-**Finished all five?** You can now design complete programs. The plotting project opens after Stage 11. Check the [roadmap](../../README.md#learning-roadmap) for the next stage.
+**Finished all five?** You can now design complete programs. The plotting project opens after Stage 11. Continue to [Stage 08](../../08-advanced-python/README.md).
 
 [← Previous project](09-file-organiser.md) | [All projects](../README.md)

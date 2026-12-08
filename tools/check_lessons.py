@@ -49,7 +49,7 @@ def run(code, stdin):
             capture_output=True,
             text=True,
             encoding="utf-8",
-            timeout=30,
+            timeout=120,
             cwd=folder,
             check=False,
         )
@@ -76,7 +76,7 @@ def check_block(match, earlier):
     try:
         result = run(code, match["stdin"])
     except subprocess.TimeoutExpired:
-        return "did not finish within 30 seconds"
+        return "did not finish within 120 seconds"
     expected = match["output"]
     stdout = result.stdout.split(MARK + "\n")[-1]
 

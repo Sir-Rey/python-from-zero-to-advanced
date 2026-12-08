@@ -1,0 +1,3 @@
+# Tools for testing and tidying code (Stage 10)
+pytest>=8
+ruff>=0.8

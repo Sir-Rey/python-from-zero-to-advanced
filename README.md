@@ -9,7 +9,7 @@ A free, step-by-step Python course that starts with "what is a program?" and is 
 
 **New here? [Start with Stage 00 →](00-getting-started/README.md)**
 
-> **Status:** Stages 00 to 07, with the beginner and intermediate projects, are complete. The rest are planned and will be added in order.
+> **Status:** Stages 00 to 10, with the beginner and intermediate projects, are complete. The rest are planned and will be added in order.
 
 ## Contents
 
@@ -51,9 +51,9 @@ Follow the stages in order. Each one relies on those before it.
 | 05 | [Files and data](05-file-handling/README.md) | ✅ Available |
 | 06 | [Error handling and debugging](06-error-handling/README.md) | ✅ Available |
 | 07 | [Object-oriented programming](07-object-oriented-programming/README.md), then the [intermediate projects](15-capstone-projects/README.md) | ✅ Available |
-| 08 | Advanced Python | Planned |
-| 09 | Algorithms and data structures | Planned |
-| 10 | Development tools and testing | Planned |
+| 08 | [Advanced Python](08-advanced-python/README.md) | ✅ Available |
+| 09 | [Algorithms and data structures](09-algorithms-and-data-structures/README.md) | ✅ Available |
+| 10 | [Development tools and testing](10-development-tools/README.md) | ✅ Available |
 | 11 | Scientific and data libraries | Planned |
 | 12 | Data analysis | Planned |
 | 13 | APIs, databases and automation | Planned |
@@ -73,7 +73,7 @@ Everything runs in **Google Colab** or **VS Code**. Pick one:
 
 Try it now: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sir-Rey/python-from-zero-to-advanced/blob/main/notebooks/00-getting-started/04-running-python.ipynb)
 
-[Stage 00, Lesson 3](00-getting-started/lessons/03-setup-colab-and-vs-code.md) explains every step. The stages available now need no extra packages.
+[Stage 00, Lesson 3](00-getting-started/lessons/03-setup-colab-and-vs-code.md) explains every step. Stages 00 to 09 need no extra packages. Stage 10 shows you how to install them.
 
 ## How to use the course
 

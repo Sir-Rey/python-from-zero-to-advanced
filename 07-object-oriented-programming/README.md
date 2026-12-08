@@ -19,4 +19,4 @@ You don't need OOP for every program. But the libraries you'll use later, includ
 | 7 | [Polymorphism and abstraction](lessons/07-polymorphism.md) | Treat different objects in the same way |
 | 8 | [Composition and dataclasses](lessons/08-composition-and-dataclasses.md) | Combine objects, and write classes quickly |
 
-When you finish, take the [Stage 07 assessment](assessment.md). Then you are ready for the [intermediate projects](../15-capstone-projects/README.md). Answers are in the [Stage 07 solutions](../solutions/07-object-oriented-programming.md).
+When you finish, take the [Stage 07 assessment](assessment.md). Then do the [intermediate projects](../15-capstone-projects/README.md), and go on to [Stage 08](../08-advanced-python/README.md). Answers are in the [Stage 07 solutions](../solutions/07-object-oriented-programming.md).
