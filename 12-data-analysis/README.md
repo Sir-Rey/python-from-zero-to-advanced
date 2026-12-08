@@ -18,6 +18,6 @@ You know the tools. Now you'll use them together, from a messy file to a conclus
 | 8 | [Analysing experiments](lessons/08-analysing-experiments.md) | Choose and run the right test for a trial |
 | 9 | [Reproducible workflows](lessons/09-reproducible-workflows.md) | Build an analysis that anyone can rerun |
 
-When you finish, take the [Stage 12 assessment](assessment.md), and do [Project 11](../15-capstone-projects/intermediate/11-visualisation-report.md). Answers are in the [Stage 12 solutions](../solutions/12-data-analysis.md).
+When you finish, take the [Stage 12 assessment](assessment.md), do [Project 11](../15-capstone-projects/intermediate/11-visualisation-report.md), then go to [Stage 13](../13-apis-databases-and-automation/README.md). Answers are in the [Stage 12 solutions](../solutions/12-data-analysis.md).
 
 All data here is **simulated**.

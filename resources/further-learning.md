@@ -19,6 +19,12 @@ You can also ask Python itself. Run `help(print)` in a notebook cell.
 - [Exercism Python track](https://exercism.org/tracks/python): short exercises
 - [Rosalind](https://rosalind.info/): learn bioinformatics by solving problems
 
-## Libraries you will meet later
+## After the course
+
+- [Dive into Deep Learning](https://d2l.ai/): a free book with PyTorch code
+- [PyTorch tutorials](https://docs.pytorch.org/tutorials/)
+- [Kaggle Learn](https://www.kaggle.com/learn): short courses and practice datasets
+
+## Main libraries in the course
 
 [NumPy](https://numpy.org/), [pandas](https://pandas.pydata.org/), [Matplotlib](https://matplotlib.org/), [scikit-learn](https://scikit-learn.org/), [Biopython](https://biopython.org/), [OpenCV](https://opencv.org/), [PyTorch](https://pytorch.org/)

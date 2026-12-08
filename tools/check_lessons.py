@@ -52,7 +52,12 @@ def run(code, stdin):
             text=True,
             encoding="utf-8",
             timeout=300,
-            env={**os.environ, "MPLBACKEND": "Agg", "PYTHONWARNINGS": "ignore"},
+            env={
+                **os.environ,
+                "MPLBACKEND": "Agg",
+                "PYTHONWARNINGS": "ignore",
+                "OMP_NUM_THREADS": "1",
+            },
             cwd=folder,
             check=False,
         )

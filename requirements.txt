@@ -1,4 +1,4 @@
-# Libraries for Stages 11 and 12
+# Libraries for Stages 11 to 14 (Stage 14 also needs requirements-ml.txt)
 # Install with: python -m pip install -r requirements.txt
 numpy>=2.0
 pandas>=2.2
@@ -12,3 +12,5 @@ pillow>=11
 opencv-python>=4.11
 requests>=2.32
 biopython>=1.84
+openpyxl>=3.1
+beautifulsoup4>=4.12
