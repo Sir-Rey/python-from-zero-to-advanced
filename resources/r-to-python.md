@@ -46,6 +46,22 @@ A quick comparison for the stages available so far.
 | Test | `expect_equal(a, b)` | `assert a == b` (pytest) |
 | Run a script | `Rscript file.R` | `python file.py` |
 
+## Data analysis
+
+| Task | R (tidyverse) | Python (pandas) |
+|---|---|---|
+| Read a CSV | `read_csv("x.csv")` | `pd.read_csv("x.csv")` |
+| Structure, summary | `str(d)`, `summary(d)` | `d.info()`, `d.describe()` |
+| Filter rows | `filter(d, x > 4)` | `d[d["x"] > 4]` |
+| Choose columns | `select(d, a, b)` | `d[["a", "b"]]` |
+| New column | `mutate(d, y = x * 2)` | `d.assign(y=d["x"] * 2)` |
+| Summarise groups | `group_by(g) \|> summarise(mean(x))` | `d.groupby("g")["x"].mean()` |
+| Join | `left_join(a, b)` | `a.merge(b, how="left")` |
+| Wide to long | `pivot_longer()` | `d.melt()` |
+| t-test | `t.test(a, b)` | `stats.ttest_ind(a, b, equal_var=False)` |
+| Linear model | `lm(y ~ x, d)` | `smf.ols("y ~ x", d).fit()` |
+| Scatter plot | `ggplot(d, aes(x, y, colour = g)) + geom_point()` | `sns.scatterplot(d, x="x", y="y", hue="g")` |
+
 ## Seven differences that catch R users
 
 1. **Python counts from 0.** The first item is `x[0]`.

@@ -4,11 +4,13 @@ Usage: python tools/check_lessons.py
 The block labels are described in CONTRIBUTING.md.
 """
 
+import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,7 +51,8 @@ def run(code, stdin):
             capture_output=True,
             text=True,
             encoding="utf-8",
-            timeout=120,
+            timeout=300,
+            env={**os.environ, "MPLBACKEND": "Agg", "PYTHONWARNINGS": "ignore"},
             cwd=folder,
             check=False,
         )
@@ -76,7 +79,7 @@ def check_block(match, earlier):
     try:
         result = run(code, match["stdin"])
     except subprocess.TimeoutExpired:
-        return "did not finish within 120 seconds"
+        return "did not finish within 300 seconds"
     expected = match["output"]
     stdout = result.stdout.split(MARK + "\n")[-1]
 
@@ -116,33 +119,51 @@ def check_links(path, text):
             yield f"missing heading: {target}"
 
 
+def collect_blocks(text):
+    """Return each block with the code that it continues from."""
+    blocks = []
+    earlier = ""
+    for match in BLOCK.finditer(text):
+        labels = set(match["label"].split())
+        blocks.append((match, earlier))
+        if not labels:
+            earlier = match["code"]
+        elif labels == {"continue"}:
+            earlier += "\n" + match["code"]
+    return blocks
+
+
+def check_example(path):
+    result = run(path.read_text(encoding="utf-8"), None)
+    return result.stderr.strip() if result.returncode != 0 else None
+
+
 def main():
     problems = []
-    blocks = 0
+    jobs = []
     files = [p for p in sorted(ROOT.rglob("*.md")) if ".venv" not in p.parts]
-    for path in files:
-        text = path.read_text(encoding="utf-8")
-        name = path.relative_to(ROOT).as_posix()
-        earlier = ""
-        for match in BLOCK.finditer(text):
-            labels = set(match["label"].split())
-            blocks += not labels & NOT_RUN
-            problem = check_block(match, earlier)
-            if not labels:
-                earlier = match["code"]
-            elif labels == {"continue"}:
-                earlier += "\n" + match["code"]
-            if problem:
-                line = text.count("\n", 0, match.start("code"))
-                problems.append(f"{name}:{line}: {problem}")
-        problems.extend(f"{name}: {p}" for p in check_links(path, text))
+    with ThreadPoolExecutor(os.cpu_count()) as pool:
+        for path in files:
+            text = path.read_text(encoding="utf-8")
+            name = path.relative_to(ROOT).as_posix()
+            problems.extend(f"{name}: {p}" for p in check_links(path, text))
+            for match, earlier in collect_blocks(text):
+                if not set(match["label"].split()) & NOT_RUN:
+                    line = text.count("\n", 0, match.start("code"))
+                    jobs.append(
+                        (f"{name}:{line}", pool.submit(check_block, match, earlier))
+                    )
+        blocks = len(jobs)
+        for path in sorted(ROOT.glob("[0-9][0-9]-*/examples/*.py")):
+            jobs.append((path.name, pool.submit(check_example, path)))
+        problems.extend(
+            f"{place}: {job.result()}" for place, job in jobs if job.result()
+        )
 
-    for path in sorted(ROOT.glob("[0-9][0-9]-*/examples/*.py")):
-        result = run(path.read_text(encoding="utf-8"), None)
-        if result.returncode != 0:
-            problems.append(f"{path.relative_to(ROOT)}: {result.stderr.strip()}")
-
-    print("\n\n".join(problems))
+    for problem in problems:
+        print(problem, end="\n\n")
+        if "GITHUB_ACTIONS" in os.environ:
+            print("::error::" + problem[-900:].replace("%", "%25").replace("\n", "%0A"))
     print(f"{len(files)} files, {blocks} code blocks run, {len(problems)} problems")
     return 1 if problems else 0
 

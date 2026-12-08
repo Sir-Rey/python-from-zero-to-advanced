@@ -18,4 +18,4 @@ You can write programs that work. This stage is about programs that **keep** wor
 | 8 | [Git workflows](lessons/08-git-workflows.md) | Use branches, pull requests and good commit messages |
 | 9 | [Documentation and automation](lessons/09-documentation-and-ci.md) | Write a README, and run tests on GitHub |
 
-When you finish, take the [Stage 10 assessment](assessment.md). Answers are in the [Stage 10 solutions](../solutions/10-development-tools.md).
+When you finish, take the [Stage 10 assessment](assessment.md), then go to [Stage 11](../11-python-libraries/README.md). Answers are in the [Stage 10 solutions](../solutions/10-development-tools.md).

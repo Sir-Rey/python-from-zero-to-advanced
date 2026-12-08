@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 (2026-12-08)
+
+- Stage 11: Scientific and data libraries (13 lessons).
+- Stage 12: Data analysis (9 lessons).
+- Project 11: Data visualisation report.
+
 ## 0.5.0 (2026-12-08)
 
 - Stage 08: Advanced Python (10 lessons).
