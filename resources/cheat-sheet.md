@@ -1,4 +1,4 @@
-# Cheat sheet: Stages 00 to 04
+# Cheat sheet: Stages 00 to 07
 
 | Task | Colab or notebook | Script in VS Code |
 |---|---|---|
@@ -101,6 +101,63 @@ C 5.0
 ('C', 5.0)
 ```
 
+## Files, errors and classes
+
+```python
+import csv
+import json
+from dataclasses import dataclass
+from pathlib import Path
+
+# Text
+with open("notes.txt", "w", encoding="utf-8") as file:
+    file.write("Plot 1\n")
+with open("notes.txt", encoding="utf-8") as file:
+    for line in file:
+        print(line.strip())
+
+# CSV
+with open("sorghum_trial.csv", newline="", encoding="utf-8") as file:
+    rows = list(csv.DictReader(file))
+print(len(rows), rows[0]["variety"])
+
+# JSON and folders
+Path("results").mkdir(exist_ok=True)
+path = Path("results") / "mean.json"
+path.write_text(json.dumps({"mean": 4.2}), encoding="utf-8")
+print(json.loads(path.read_text(encoding="utf-8")))
+
+# Errors
+try:
+    height = float("tall")
+except ValueError as error:
+    print("Problem:", error)
+
+
+# Classes
+@dataclass
+class Plot:
+    name: str
+    area_m2: float
+
+    def hectares(self):
+        return self.area_m2 / 10_000
+
+
+plot = Plot("A1", 15)
+print(plot, plot.hectares())
+```
+
+Output:
+
+```text
+Plot 1
+24 A
+{'mean': 4.2}
+Problem: could not convert string to float: 'tall'
+Plot(name='A1', area_m2=15) 0.0015
+```
+
 ## Errors
 
 | Error | Usual cause |
@@ -112,5 +169,7 @@ C 5.0
 | `ValueError` | Converting unsuitable text, such as `int("3.5")` |
 | `IndexError` | Position doesn't exist |
 | `KeyError` | Key isn't in the dictionary |
+| `AttributeError` | That value has no such method or attribute |
+| `FileNotFoundError` | Wrong name or folder |
 | `AssertionError` | An `assert` test failed |
 | `ZeroDivisionError` | Dividing by zero |

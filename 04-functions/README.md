@@ -19,4 +19,4 @@ You have used functions such as `print()` and `len()` from the start. Now you wi
 
 A complete program using this stage is in [`examples/seed_planner.py`](examples/seed_planner.py). Open it in VS Code and click ▷, or paste it into a Colab cell.
 
-When you finish, take the [Stage 04 assessment](assessment.md). Then you are ready for the [beginner projects](../15-capstone-projects/README.md). Answers are in the [Stage 04 solutions](../solutions/04-functions.md).
+When you finish, take the [Stage 04 assessment](assessment.md). Then do the [beginner projects](../15-capstone-projects/README.md), and go on to [Stage 05](../05-file-handling/README.md). Answers are in the [Stage 04 solutions](../solutions/04-functions.md).

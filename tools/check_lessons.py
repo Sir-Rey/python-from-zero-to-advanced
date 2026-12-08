@@ -5,12 +5,14 @@ The block labels are described in CONTRIBUTING.md.
 """
 
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+MARK = "@@ the code being checked starts here @@"
 
 BLOCK = re.compile(
     r"(?:<!-- stdin: (?P<stdin>.*?) -->\n)?"
@@ -18,6 +20,8 @@ BLOCK = re.compile(
     r"(?:\nOutput[^\n]*:\n\n```text\n(?P<output>.*?)^```)?",
     re.DOTALL | re.MULTILINE,
 )
+# Blocks with these labels are shown to the reader but not run by the checker.
+NOT_RUN = {"exercise", "download"}
 LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 FENCE = re.compile(r"^```.*?^```", re.DOTALL | re.MULTILINE)
 
@@ -36,6 +40,7 @@ exec(compile(open(sys.argv[1], encoding="utf-8").read(), "lesson.py", "exec"))
 
 def run(code, stdin):
     with tempfile.TemporaryDirectory() as folder:
+        shutil.copytree(ROOT / "datasets", folder, dirs_exist_ok=True)
         script = Path(folder) / "lesson.py"
         script.write_text(code, encoding="utf-8")
         return subprocess.run(
@@ -55,20 +60,27 @@ def tidy(text):
     return [line.rstrip() for line in text.rstrip().splitlines()]
 
 
-def check_block(match):
-    """Return a description of the problem, or None if the block is fine."""
-    label = match["label"].strip()
-    if label == "exercise":
+def check_block(match, earlier):
+    """Return a description of the problem, or None if the block is fine.
+
+    earlier is the code that a "continue" block carries on from.
+    """
+    labels = set(match["label"].split())
+    if labels & NOT_RUN:
         return None
-    if label not in ("", "error"):
-        return f"unknown label {label!r}"
+    if labels - {"error", "continue"}:
+        return f"unknown label {match['label'].strip()!r}"
+    code = match["code"]
+    if "continue" in labels:
+        code = f"{earlier}\nprint({MARK!r})\n{code}"
     try:
-        result = run(match["code"], match["stdin"])
+        result = run(code, match["stdin"])
     except subprocess.TimeoutExpired:
         return "did not finish within 30 seconds"
     expected = match["output"]
+    stdout = result.stdout.split(MARK + "\n")[-1]
 
-    if label == "error":
+    if "error" in labels:
         if result.returncode == 0:
             return "expected an error, but the code ran"
         if expected is None:
@@ -81,8 +93,8 @@ def check_block(match):
 
     if result.returncode != 0:
         return result.stderr.strip()
-    if expected is not None and tidy(result.stdout) != tidy(expected):
-        return f"expected:\n{expected}\ngot:\n{result.stdout}"
+    if expected is not None and tidy(stdout) != tidy(expected):
+        return f"expected:\n{expected}\ngot:\n{stdout}"
     return None
 
 
@@ -111,9 +123,15 @@ def main():
     for path in files:
         text = path.read_text(encoding="utf-8")
         name = path.relative_to(ROOT).as_posix()
+        earlier = ""
         for match in BLOCK.finditer(text):
-            blocks += match["label"].strip() != "exercise"
-            problem = check_block(match)
+            labels = set(match["label"].split())
+            blocks += not labels & NOT_RUN
+            problem = check_block(match, earlier)
+            if not labels:
+                earlier = match["code"]
+            elif labels == {"continue"}:
+                earlier += "\n" + match["code"]
             if problem:
                 line = text.count("\n", 0, match.start("code"))
                 problems.append(f"{name}:{line}: {problem}")
