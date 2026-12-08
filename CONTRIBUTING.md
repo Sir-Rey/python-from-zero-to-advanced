@@ -21,6 +21,7 @@ Each lesson has: learning objectives, introduction, the idea in plain English, w
 
 - Explain a term before using it. Use only what earlier lessons have taught.
 - Introduce one new idea per example.
+- Give plenty of examples. From Stage 05 on, aim for at least eight runnable ones in each lesson.
 - Use short sentences and plain words.
 - Link to official documentation where you can, and check that each link works.
 - Write original explanations. Don't copy from other tutorials.
@@ -40,6 +41,10 @@ Each lesson has: learning objectives, introduction, the idea in plain English, w
 |---|---|
 | ` ```python ` | Runs it. If a line starting with `Output` and a `text` block follow, the output must match |
 | ` ```python error ` | Must fail, and the last line of the error must match |
+| ` ```python continue ` | Runs it after the blocks it carries on from. Can be combined, as in `error continue` |
+| ` ```python download ` | Doesn't run it, but makes it a notebook cell (for downloading practice data) |
 | ` ```python exercise ` | Doesn't run it (unfinished or deliberately broken code) |
+
+Blocks can read the files in `datasets/` by name.
 
 For code that uses `input()`, put the typed values on the line above the block: `<!-- stdin: 5|2.5 -->`.

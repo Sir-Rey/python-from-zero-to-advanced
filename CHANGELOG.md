@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 (2026-12-08)
+
+- Stage 05: Working with files and data (6 lessons).
+- Stage 06: Error handling and debugging (5 lessons).
+- Stage 07: Object-oriented programming (8 lessons).
+- Five intermediate projects.
+- More code examples in each lesson, and a simulated sorghum dataset.
+
 ## 0.3.0 (2026-12-07)
 
 - Stage 03: Data structures (8 lessons).

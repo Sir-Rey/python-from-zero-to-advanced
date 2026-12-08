@@ -29,6 +29,12 @@ A quick comparison for the stages available so far.
 | Apply to each item | `sapply(x, f)` | `[f(item) for item in x]` |
 | Define a function | `f <- function(x) x + 1` | `def f(x): return x + 1` |
 | Load a toolbox | `library(stats)` | `import statistics` |
+| Read a CSV | `read.csv("x.csv")` | `csv.DictReader(file)` (pandas later) |
+| List files | `list.files(pattern = "csv$")` | `Path(".").glob("*.csv")` |
+| Build a path | `file.path("data", "x.csv")` | `Path("data") / "x.csv"` |
+| Handle an error | `tryCatch(..., error = ...)` | `try:` and `except ValueError:` |
+| Stop with an error | `stop("message")` | `raise ValueError("message")` |
+| Missing value | `NA` | `None` |
 | Run a script | `Rscript file.R` | `python file.py` |
 
 ## Six differences that catch R users

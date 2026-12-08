@@ -9,7 +9,7 @@ A free, step-by-step Python course that starts with "what is a program?" and is 
 
 **New here? [Start with Stage 00 →](00-getting-started/README.md)**
 
-> **Status:** Stages 00 to 04 and the beginner projects are complete. The rest are planned and will be added in order.
+> **Status:** Stages 00 to 07, with the beginner and intermediate projects, are complete. The rest are planned and will be added in order.
 
 ## Contents
 
@@ -48,9 +48,9 @@ Follow the stages in order. Each one relies on those before it.
 | 02 | [Control flow](02-control-flow/README.md) | ✅ Available |
 | 03 | [Data structures](03-data-structures/README.md) | ✅ Available |
 | 04 | [Functions and modules](04-functions/README.md), then the [beginner projects](15-capstone-projects/README.md) | ✅ Available |
-| 05 | Files and data | Planned |
-| 06 | Error handling and debugging | Planned |
-| 07 | Object-oriented programming, then intermediate projects | Planned |
+| 05 | [Files and data](05-file-handling/README.md) | ✅ Available |
+| 06 | [Error handling and debugging](06-error-handling/README.md) | ✅ Available |
+| 07 | [Object-oriented programming](07-object-oriented-programming/README.md), then the [intermediate projects](15-capstone-projects/README.md) | ✅ Available |
 | 08 | Advanced Python | Planned |
 | 09 | Algorithms and data structures | Planned |
 | 10 | Development tools and testing | Planned |
@@ -58,7 +58,7 @@ Follow the stages in order. Each one relies on those before it.
 | 12 | Data analysis | Planned |
 | 13 | APIs, databases and automation | Planned |
 | 14 | Machine learning and computer vision | Planned |
-| 15 | [Projects](15-capstone-projects/README.md) | Beginner available, others planned |
+| 15 | [Projects](15-capstone-projects/README.md) | Beginner and intermediate available |
 
 ## Set up
 
@@ -107,6 +107,7 @@ Three to five sessions of 45 minutes a week works for many people. If you can't 
 ├── examples/                programs to run (.py), from Stage 01
 └── assessment.md            review questions and mini-project
 15-capstone-projects/      Project briefs, by level
+datasets/                  Simulated practice data
 notebooks/                 The lessons and projects as notebooks, for Colab and VS Code
 solutions/                 Explained answers, by stage
 progress/                  Progress tracker

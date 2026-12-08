@@ -75,6 +75,6 @@ print("All tests passed")
 - Add the median, and the coefficient of variation (the SD as a percentage of the mean).
 - Use data from your own field, lab or daily life.
 
-**Finished all five?** You can now write real programs. Check the [roadmap](../../README.md#learning-roadmap) for the next stage.
+**Finished all five?** You can now write real programs. Continue to [Stage 05](../../05-file-handling/README.md).
 
 [← Previous project](04-grade-calculator.md) | [All projects](../README.md)

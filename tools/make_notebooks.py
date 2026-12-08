@@ -80,12 +80,12 @@ def make_notebook(lesson, text):
     exercises_start = text.find("## Exercises")
     position = 0
     for match in CODE.finditer(text):
-        label = match[1].strip()
+        labels = set(match[1].split())
         # Broken examples outside the exercises are for reading only.
-        if label == "exercise" and match.start() < exercises_start:
+        if "exercise" in labels and match.start() < exercises_start:
             continue
         add_text(text[position : match.start()])
-        add("code", match[2], may_fail=bool(label))
+        add("code", match[2], may_fail=bool(labels & {"error", "exercise"}))
         position = match.end()
     add_text(text[position:])
 

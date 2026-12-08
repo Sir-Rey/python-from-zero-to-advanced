@@ -68,6 +68,45 @@ Fork the repository, then edit this file in your copy. Change `[ ]` to `[x]` whe
 - [ ] 4. Student grade calculator
 - [ ] 5. Data summary program
 
+## Stage 05: Files and data
+
+- [ ] 1. Writing text files
+- [ ] 2. Reading text files
+- [ ] 3. Paths and folders
+- [ ] 4. CSV files
+- [ ] 5. JSON files
+- [ ] 6. Excel, and a full workflow
+- [ ] **Assessment: field diary**
+
+## Stage 06: Error handling and debugging
+
+- [ ] 1. Kinds of errors and tracebacks
+- [ ] 2. try and except
+- [ ] 3. else, finally and raise
+- [ ] 4. Debugging techniques
+- [ ] 5. Defensive, reliable code
+- [ ] **Assessment: data quality checker**
+
+## Stage 07: Object-oriented programming
+
+- [ ] 1. Why objects?
+- [ ] 2. \_\_init\_\_, attributes and methods
+- [ ] 3. Instance and class variables
+- [ ] 4. Special methods
+- [ ] 5. Encapsulation and properties
+- [ ] 6. Inheritance and custom exceptions
+- [ ] 7. Polymorphism and abstraction
+- [ ] 8. Composition and dataclasses
+- [ ] **Assessment: seed bank**
+
+## Intermediate projects
+
+- [ ] 6. Statistics calculator
+- [ ] 7. CSV data analyser
+- [ ] 8. Student record system
+- [ ] 9. File organiser
+- [ ] 10. Agricultural dataset explorer
+
 ## My notes
 
 | Date | What I learned | What to review |
